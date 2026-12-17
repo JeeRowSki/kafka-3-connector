@@ -1,0 +1,13 @@
+startDelaySeconds: 0
+
+lowercaseOutputName: true
+lowercaseOutputLabelNames: true
+
+includeObjectNames:
+  - "kafka.connect:*"
+  - "debezium.postgres:*"
+  - "java.lang:type=Memory"
+  - "java.lang:type=Threading"
+
+rules:
+  - pattern: ".*"
